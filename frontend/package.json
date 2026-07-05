@@ -1,0 +1,36 @@
+{
+  "name": "collab-text-editor",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "axios": "latest",
+    "m": "latest",
+    "o": "latest",
+    "n": "latest",
+    "a": "latest",
+    "c": "latest",
+    "-": "latest",
+    "e": "latest",
+    "d": "latest",
+    "i": "latest",
+    "t": "latest",
+    "r": "latest",
+    "y": "latest",
+    "j": "latest",
+    "s": "latest",
+    "w": "latest",
+    "b": "latest",
+    "k": "latest",
+    "x": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions"
+  ]
+}

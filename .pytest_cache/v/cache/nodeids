@@ -1,0 +1,4 @@
+[
+  "tests/test_main.py::test_health",
+  "tests/test_main.py::test_health_reports_rooms"
+]
